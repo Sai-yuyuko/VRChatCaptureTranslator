@@ -1,0 +1,17 @@
+{
+  "action_sets": [
+    {"name":"/actions/shortcut","usage":"single"},
+    {"name":"/actions/selection","usage":"single"}
+  ],
+  "actions": [
+    {"name":"/actions/shortcut/in/toggle","type":"boolean","requirement":"mandatory"},
+    {"name":"/actions/selection/in/select","type":"boolean","requirement":"mandatory"},
+    {"name":"/actions/selection/in/aim","type":"pose","requirement":"optional"}
+  ],
+  "default_bindings": [
+    {"controller_type":"oculus_touch","binding_url":"quest-touch.json"}
+  ],
+  "localization": [
+    {"language_tag":"en_US","/actions/shortcut":"Translation shortcut","/actions/shortcut/in/toggle":"Open or close with a double press","/actions/selection":"Select text","/actions/selection/in/select":"Drag selection","/actions/selection/in/aim":"Aim pointer"}
+  ]
+}

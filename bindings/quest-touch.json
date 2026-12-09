@@ -1,0 +1,24 @@
+{
+  "app_key": "vrchat.capture.translator.zh",
+  "controller_type": "oculus_touch",
+  "name": "VRChat Capture Translator - Quest Touch",
+  "description": "Double-press left X to open the overlay. Hold the right trigger to drag a selection.",
+  "alias_info": {},
+  "options": {},
+  "simulated_actions": [],
+  "bindings": {
+    "/actions/shortcut": {
+      "sources": [
+        {"path":"/user/hand/left/input/x","mode":"button","inputs":{"click":{"output":"/actions/shortcut/in/toggle"}}}
+      ]
+    },
+    "/actions/selection": {
+      "sources": [
+        {"path":"/user/hand/right/input/trigger","mode":"button","inputs":{"click":{"output":"/actions/selection/in/select"}}}
+      ],
+      "poses": [
+        {"path":"/user/hand/right/pose/tip","output":"/actions/selection/in/aim"}
+      ]
+    }
+  }
+}
