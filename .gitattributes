@@ -1,0 +1,3 @@
+third_party/openvr/openvr_api.dll binary
+third_party/openvr/openvr_api.cs -text
+third_party/openvr/LICENSE.txt -text

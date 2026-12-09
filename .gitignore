@@ -1,0 +1,17 @@
+dist/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+!/third_party/openvr/openvr_api.dll
+
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
